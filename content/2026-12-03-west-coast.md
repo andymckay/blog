@@ -36,7 +36,7 @@ Because of the lack of campgrounds between Tsusiat and Cribbs, this is always a 
 
 At this point we'd be hiking and hanging out with some new friends (👋 to B and B if you are reading). They were great to chat to and kept my daughter distracted. We had some high tides getting to Cribbs, so we had to do a little inland and little on the beach, skirting the high tides a bit.
 
-People were wanting to keep going, but my daughter and I decided that the cable car at Carmanah was just too much for us and after 24km crashed at Carmanah. There was only one other person there so we had a nice quite camp.
+People were wanting to keep going, but my daughter and I decided that the cable car at Carmanah was just too much for us and after 24km crashed at Carmanah. There was only one other person there so we had a quiet camp.
 
 At this point every day had been overcast and cloudy, but no rain. Perfect for the West Coast Trail.
 
