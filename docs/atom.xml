@@ -1,12 +1,304 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <title>Andy McKay</title>
-    <updated>2026-09-26T23:33:06.228056+00:00</updated>
+    <updated>2026-12-03T13:42:01.121754+00:00</updated>
     <id>https://mckay.pub/</id>
     <author>
         <name>Andy McKay</name>
         <email>andy@mckay.pub</email>
     </author>
+    
+    <entry>
+        <title>West Coast Trail</title>
+        <link href="https://mckay.pub/2026-12-03-west-coast.html"/>
+        <published>2026-12-03T00:00:00+00:00</published>
+        <id>https://mckay.pub/2026-12-03-west-coast.html</id>
+        <content type="html">
+            &lt;p&gt;I&#39;ve done the West Coast Trail &lt;a href=&#34;https://mckay.pub/2025-08-24-west-coast-trail.html&#34;&gt;three times in the past&lt;/a&gt; so I wasn&#39;t planning on doing it this year, until my daughter said she&#39;d like to do it. So I jumped at the oppportunity to do it again.&lt;/p&gt;
+&lt;p&gt;Logistics were slightly different this time, we went from north to south. We drove to Gordon River, left the car there and took the &lt;a href=&#34;https://trailbus.com/#&#34;&gt;Trail bus&lt;/a&gt; up to Pachena Bay. We thought that for two people, this would be slightly cheaper. It turns out it wasn&#39;t much cheaper since it cost quite a bit to park the car at Gordon River.&lt;/p&gt;
+&lt;p&gt;In the past I&#39;ve gone for a &lt;a href=&#34;https://mckay.pub/2024-06-17-a-backpack.html&#34;&gt;30L backpack&lt;/a&gt;, but this time I took a bigger 50L Deuter backpack, so I could share some of the load with my daughter.&lt;/p&gt;
+&lt;h3 id=&#34;day-one-pachena-bay-to-darling-river&#34;&gt;Day One: Pachena Bay to Darling River&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;14.42 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 4h 17m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 448.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-wctdayone&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-wctdayone&#34;&gt;
+        &lt;img src=&#34;/files/gpx/wctdayone/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/wctdayone/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-wctdayone&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/wctdayone/AND_6420.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;The first day on the trail is one of those days where eagerness to get going it held in check by the logistics of waiting for the bus, waiting for the briefing and so on before getting onto the trail. &lt;/p&gt;
+&lt;p&gt;Within the first few hours it becamse clear that compared to the past, the trail was really dry with much less mud compared to normal. Sea lion rock did not disappoint and was worth the detour.&lt;/p&gt;
+&lt;p&gt;We saw our only two black bears on this day, one of them on the beach after Michigan, where it was rummaging around the logs at the high tide mark. As ever we gave it as much space as we could as we headed on towards darling.&lt;/p&gt;
+&lt;h3 id=&#34;day-two-darling-river-to-tsusiat-falls&#34;&gt;Day Two: Darling River to Tsusiat Falls&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;11.78 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 4h 26m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 274.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-wctdaytwo&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-wctdaytwo&#34;&gt;
+        &lt;img src=&#34;/files/gpx/wctdaytwo/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/wctdaytwo/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-wctdaytwo&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/wctdaytwo/AND_6424.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;This was my first time stopping at Darling River and gave us a relatively short hike over to Tsusiat the next day. We got to Tsusiat early in the afternoon and were able to enjoy the beach and go for a swim (or a nap) and relax.&lt;/p&gt;
+&lt;h3 id=&#34;day-three-tsusiat-falls-to-carmanah&#34;&gt;Day Three: Tsusiat Falls to Carmanah&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;24.44 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 8h 39m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 520.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-wctdaythree&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-wctdaythree&#34;&gt;
+        &lt;img src=&#34;/files/gpx/wctdaythree/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/wctdaythree/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-wctdaythree&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;Because of the lack of campgrounds between Tsusiat and Cribbs, this is always a long day. Although it&#39;s long, with the ferry and the long boardwalks, it is a relatively easy walking day. It does have some of my favourite views before arriving at the ferry with the high cliffs looking down onto pristine beaches.&lt;/p&gt;
+&lt;p&gt;At this point we&#39;d be hiking and hanging out with some new friends (👋 to B and B if you are reading). They were great to chat to and kept my daughter distracted. We had some high tides getting to Cribbs, so we had to do a little inland and little on the beach, skirting the high tides a bit.&lt;/p&gt;
+&lt;p&gt;People were wanting to keep going, but my daughter and I decided that the cable car at Carmanah was just too much for us and after 24km crashed at Carmanah. There was only one other person there so we had a nice quite camp.&lt;/p&gt;
+&lt;p&gt;At this point every day had been overcast and cloudy, but no rain. Perfect for the West Coast Trail.&lt;/p&gt;
+&lt;h3 id=&#34;day-four-carmanah-to-campers-bay&#34;&gt;Day Four: Carmanah to Campers Bay&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;17.83 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 8h 4m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 418.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-wctdayfour&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-wctdayfour&#34;&gt;
+        &lt;img src=&#34;/files/gpx/wctdayfour/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/wctdayfour/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-wctdayfour&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/wctdayfour/AND_6513.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;A pleasant surprise happened this morning when a friend appeared on the trail (👋 to C if you are reading). It was so good to see them and we had a good natter.&lt;/p&gt;
+&lt;p&gt;Yesterday was a bit of a long day and I knew what was coming after Walbran and I kept warning my daughter. At this point we were ahead of schedule, so getting to Campers wasn&#39;t needed. Unless we wanted to do Owen Point. If we didn&#39;t make it to Campers the tides would not work in our favour and Owen Point would not work.&lt;/p&gt;
+&lt;p&gt;So we pushed on... and this part is still hard it doesn&#39;t matter if you are going north to south or the other direction. Going south to north, I didn&#39;t realise the climb to get over the hill to get into Campers was as big as it was. &lt;/p&gt;
+&lt;p&gt;This was a tiring day, but coming into Campers and seeing the friends we&#39;d made on the way, really did cheer us up.&lt;/p&gt;
+&lt;h3 id=&#34;day-five-campers-bay-to-thrashers&#34;&gt;Day Five: Campers Bay to Thrashers&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;8.74 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 4h 15m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 213.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-wctdayfive&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-wctdayfive&#34;&gt;
+        &lt;img src=&#34;/files/gpx/wctdayfive/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/wctdayfive/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-wctdayfive&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/wctdayfive/AND_6615.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;Given the tides, we had to get moving early to get Owen Point. This was my first time doing Owen Point because leaving from Gordon River means that the tides never worked in my favour.&lt;/p&gt;
+&lt;p&gt;It was an experience and I&#39;d been warned about how hard it is and it did not disappoint. It was a hard day, with lots of rocks and surge channels. It was slippy and I did slip on rocks and fell over. I&#39;m glad I did this once, but I would avoid doing it again if I had the choice.&lt;/p&gt;
+&lt;p&gt;We were both very glad to see Thrashers and enjoy the rest of the afternoon in the hot sun, relaxing on the beach. At this point, we were starting to get a little tired.&lt;/p&gt;
+&lt;h3 id=&#34;day-six-thrashers-to-gordon-river&#34;&gt;Day Six: Thrashers to Gordon River&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;5.97 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 3h 2m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 429.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-wctdaysix&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-wctdaysix&#34;&gt;
+        &lt;img src=&#34;/files/gpx/wctdaysix/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/wctdaysix/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-wctdaysix&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;I knew that getting in and out of Thrashers was tough and it didn&#39;t disappoint. That first km or so to rejoin the main trail wasn&#39;t easy. At this point on day six, we were starting to get a little tired and the last part of the trail was just a bit of a drag.&lt;/p&gt;
+&lt;h3 id=&#34;summary&#34;&gt;Summary&lt;/h3&gt;
+&lt;p&gt;This time the trail had no drama and over 6 days and 5 nights I moved at more &lt;a href=&#34;https://mckay.pub/2025-08-24-west-coast-trail.html&#34;&gt;normal pace than in the past&lt;/a&gt;. My daughter is much better at making friends than I am and moving at this normal pace meant that we chatted to and met more people and maeeting those lovely people created memories that really made the trail that much nicer.&lt;/p&gt;
+        </content>
+    </entry>
     
     <entry>
         <title>Elfin Lake</title>
