@@ -7,6 +7,7 @@ import gpxo
 import geopandas as gpd
 import matplotlib.pyplot as plt
 import pandas as pd
+import numpy as np
 
 UPDATE_ALL = True
 
@@ -49,8 +50,13 @@ def generate_elevation_plot(file):
     elevation_gain = 0
     elevation_loss = 0
     previous_height = None
-    max_height = max(elem for elem in gdf['ele'])
-    min_height = min(elem for elem in gdf['ele'])
+    for elem in gdf['ele']:
+        if elem is not np.nan:
+            if elem > max_height:
+                max_height = elem
+            if elem < min_height:
+                min_height = elem
+
     start = min(elem for elem in gdf['time'])
     elapsed_times = []
     for elem in gdf['time']:
@@ -90,6 +96,7 @@ def generate_elevation_plot(file):
     plt.tight_layout()
     plt.xlabel(None)
 
+    print(min_height, max_height)
     ax.set_ylim([max(0, min_height - 100), max_height + 10])
     fig.savefig(elevation_plot_path, dpi=300)
     print(f"  ✅ Generated elevation plot at {elevation_plot_path}")

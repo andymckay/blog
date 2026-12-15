@@ -1,12 +1,447 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <title>Andy McKay</title>
-    <updated>2026-12-03T13:42:01.121754+00:00</updated>
+    <updated>2026-12-15T01:29:33.612143+00:00</updated>
     <id>https://mckay.pub/</id>
     <author>
         <name>Andy McKay</name>
         <email>andy@mckay.pub</email>
     </author>
+    
+    <entry>
+        <title>Everest Base Camp (part one)</title>
+        <link href="https://mckay.pub/2026-12-12-everest-base-camp.html"/>
+        <published>2026-12-12T00:00:00+00:00</published>
+        <id>https://mckay.pub/2026-12-12-everest-base-camp.html</id>
+        <content type="html">
+            &lt;p&gt;At the end of November I took part in a trip with the Vancouver section of the &lt;a href=&#34;https://accvancouver.ca/&#34;&gt;Alpine Club of Canada&lt;/a&gt; to hike to Everest Base Camp and the two passes. So in November I found myself meeting up with some friends in Kathmandu about to embark on a rather epic trip for over 2 weeks, hiking in the Himalayas.&lt;/p&gt;
+&lt;p&gt;We used &lt;a href=&#34;https://nepaltrekkingexperts.com/&#34;&gt;Nepal Trekking Experts&lt;/a&gt; to organise our trip and I&#39;m really happy with help that we got. Would recommend 👍&lt;/p&gt;
+&lt;h3 id=&#34;gear-and-preparation&#34;&gt;Gear and preparation&lt;/h3&gt;
+&lt;p&gt;Based on what I&#39;d heard from other Nepal trekkers I was expecting to be ready for sleeping in tea house in -20c, in the cold and dark with a hole outside for the toilet. The trekking company we were using provided a -20c sleeping bag and duffel bag for the trip which I took, instead of buying my own (more on this later).&lt;/p&gt;
+&lt;p&gt;Instead I focused on making sure I had: several good base layers of varying thickness, a good puffy jacket, a good gore text jacket and enough gloves, hats and socks. So I did go and spend some money at Valhalla Pure beforehand.&lt;/p&gt;
+&lt;p&gt;The centre of Kathmandu is set up for trekkers heading up to the mountains. There are shops selling hiking gear everywhere, advertising big brands Rab, Arcteryx, North Face etc. So if you do need anything, you can get it there. Some of the gear might even be genuine, but it will likely be cheap.&lt;/p&gt;
+&lt;p&gt;For the hike we had some limits: 10kg for the porters to carry and our day bags for us to carry. The flight to Lukla: 10kg in our checked luggage, 5kg in carry on. I managed to hit these limits (I was 200g over the 10kg bag). But it takes a lot of work and minimalization to hit these limits and have enough gear.&lt;/p&gt;
+&lt;p&gt;A couple of other notes:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Satellite communicators (like a Garmin Inreach) are &lt;a href=&#34;https://support.garmin.com/en-US/?faq=Dq3CEPZjfRAhtToGD4Yrz9&#34;&gt;banned in some countries like Thailand, India and China&lt;/a&gt;. Since everyone on our trip was going through these countries airports on the way, no-one brought such a device. Could I change planes in Hong Kong with one and get away with it? Maybe, maybe not. I&#39;m not gonna risk it.&lt;/li&gt;
+&lt;li&gt;Get your shots and drugs a few weeks before you go, &lt;a href=&#34;https://en.wikipedia.org/wiki/Acetazolamide&#34;&gt;Diamox&lt;/a&gt; is the go to for altitude sickness. I&#39;d also recommend anything that helps with diarrhea or stomach flu.&lt;/li&gt;
+&lt;li&gt;The outfitter in Kathmandu recommended I take about 35,000 Nepalese Rupees to spend on snacks, luxuries and so on. I spent almost nothing as it turns out so was able to give this as tips instead.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;altitude&#34;&gt;Altitude&lt;/h3&gt;
+&lt;p&gt;There&#39;s no clear numbers on this but guides say something like 20% of people do not make it up and down to Everest Base Camp, altitude being the main cause of problems. In the end it always felt funny how slowly we walked and how long it took to hike from Lukla (2,860m) to Everest Base Camp (5,325m), compared with how quickly we came down.&lt;/p&gt;
+&lt;p&gt;But altitude sickness is not something to mess with, it takes time to acclimiatize. Each day we gained roughly 4-500m of elevation, with a couple of days of gaining some elevation and then going back down following the guidelines. It&#39;s amazing how quickly you can get out of breath up there and the effect it had on us.&lt;/p&gt;
+&lt;h3 id=&#34;day-one-lukla-2860m-phakding-2610m&#34;&gt;Day One: Lukla 2,860m 👉 Phakding 2,610m&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;9.88 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 5h 32m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 391.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldayone&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldayone&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldayone/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldayone/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldayone&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayone/AND_8817.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;Lukla isn&#39;t an easy place to fly in or out of, in fact it&#39;s been voted as the most dangerous airport in the world. Apart from all the other things, the weather changes quickly and it is often shut. The day before we were due to leave, no planes successfully landed. So we decided to spend some extra cash and go by helicopter to ensure our arrival. &lt;/p&gt;
+&lt;p&gt;As it turns out there was about a 2 hour window that morning and there was a continuous stream of helicopters and planes getting people in and out of the window. Helicopters are still scary to me, but I managed to survive this one.&lt;/p&gt;
+&lt;p&gt;The first days hike is a short one and actually goes downhill, it&#39;s a nice chance to get to know the group, the guides, the porters, and get some first glimpses of the mountains.&lt;/p&gt;
+&lt;h3 id=&#34;day-two-phakding-2610m-namche-bazaar-3440m&#34;&gt;Day Two: Phakding 2,610m 👉 Namche Bazaar 3,440m&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;9.82 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 7h 11m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 992.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldaytwo&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldaytwo&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldaytwo/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldaytwo/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldaytwo&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldaytwo/AND_9071.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&#34;carousel-item &#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldaytwo/AND_8886.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto me-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldaytwo&#34; data-bs-slide=&#34;prev&#34;&gt;Previous&lt;/button&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldaytwo&#34; data-bs-slide=&#34;next&#34;&gt;Next&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Namche_Bazaar&#34;&gt;Namche Bazaar&lt;/a&gt; is a town of 1,600 people clinging to the side of the mountain with dramatic views all around. It&#39;s the gateway to the Himalaya in the area, all the trails converge here. Lukla to Namche and around it are some of the busiest trails you&#39;ll see in the area.&lt;/p&gt;
+&lt;p&gt;Because our outfitter does so much business with this hotel, we got luxury rooms with ensuite toilet, showers and electric blankets. For the Himalayas this was not what I was expecting and I was warmer sleeping than I&#39;d originally planned. &lt;/p&gt;
+&lt;p&gt;It turns that because the hike to Base Camp has become so popular the tea houses and hotels on the route have been upgraded and provide rooms with thick quilts and beds all way. Want an electric blanket or ensuite? You can pay extra for that (from $20 CAD per room and up).&lt;/p&gt;
+&lt;h3 id=&#34;day-three-acclimatization-day&#34;&gt;Day Three: Acclimatization day&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;6.35 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 4h 48m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 492.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldaythree&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldaythree&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldaythree/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldaythree/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldaythree&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldaythree/AND_9538.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;For this we just needed to gain about 400m and then go back down again. Go up and sleep down is the mantra for helping you acclimatize. This was a pretty simple hike, in glorious weather and gives us our first views of Mount Everest.&lt;/p&gt;
+&lt;p&gt;At Namche Bazaar, it became clearer how this part of Nepal operates. There are no cars or roads. There is no road to Lukla. To get something to Namche Bazaar it might have come on the back of an animal, or a human for &lt;em&gt;days&lt;/em&gt; to get there. If you want a bottle of Coke at Gorak Shep (later on) it&#39;s come on the back of an animal for maybe seven days to get there. Expect to pay for that. If you don&#39;t like your hike you can: walk out, rent a horse, get a seat in a helicopter. That&#39;s it.&lt;/p&gt;
+&lt;p&gt;I didn&#39;t see a car for 15 days 😁&lt;/p&gt;
+&lt;h3 id=&#34;day-four-namche-bazaar-3440m-tengboche-3860m&#34;&gt;Day Four: Namche Bazaar 3,440m 👉 Tengboche 3,860m&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;11.32 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 7h 43m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 843.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldayfour&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldayfour&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldayfour/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldayfour/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldayfour&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayfour/AND_9980.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&#34;carousel-item &#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayfour/AND_0048.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto me-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldayfour&#34; data-bs-slide=&#34;prev&#34;&gt;Previous&lt;/button&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldayfour&#34; data-bs-slide=&#34;next&#34;&gt;Next&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;Tengboche monastery sits on top of a ridge and dominates the valley. It was our destination after Namche and the morning was a pretty easy walk. At this point there still lots of trees, bushes and animals as we work our way around the edge of the mountain.&lt;/p&gt;
+&lt;p&gt;After lunch we had the 400m+ climb to Tengboche and it really sapped us. It was hot, sunny, exposed and our first real struggle with elevation that we&#39;d had. &lt;/p&gt;
+&lt;p&gt;To distract me, there were plenty of birds including the &lt;a href=&#34;https://ebird.org/species/himmon1&#34;&gt;Himalayan Monal&lt;/a&gt;, the &lt;a href=&#34;https://ebird.org/species/himgri1&#34;&gt;Himalayan Griffon&lt;/a&gt; and the &lt;a href=&#34;https://ebird.org/species/blophe1&#34;&gt;Blood Pheasant&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;At the top the monastery is just an amazing spot. With big mountains, including Ama Dablam towering over the valley, it was one of the most picturesque spots of the trip. I spent ages taking pictures of the sun setting on the mountains. &lt;/p&gt;
+&lt;p&gt;It hadn&#39;t got really cold yet so I did try to get some star photography but this whole trip suffered from a really bright moon that became a full moon in the middle of trip - destroying my chance to get a classic Milky Way shot in the evening.&lt;/p&gt;
+&lt;p&gt;This was a real highlight of the trip.&lt;/p&gt;
+&lt;h3 id=&#34;day-five-tengboche-3860m-dingboche-4410m&#34;&gt;Day Five: Tengboche 3,860m 👉 Dingboche 4,410m&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;11.61 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 7h 4m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 703.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldayfive&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldayfive&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldayfive/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldayfive/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldayfive&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayfive/AND_0093.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;At somewhere under 12km a day, each day isn&#39;t long in horizontal distance, but the uphill can be brutal. This is one of those days I was feeling good and went at a more normal speed. I was told by the guide and porter to slow down, otherwise I won&#39;t acclimatize.&lt;/p&gt;
+&lt;p&gt;As we go above 4,000m the trees thin out and this is where the guide says that most people suffer from altitude sickness. The lack of trees give less oxygen (so he claims) and the altitude is just getting to that critical point.&lt;/p&gt;
+&lt;p&gt;Still not too cold sleeping at Dingboche, I didn&#39;t need a sleeping bag at this point. Just my sleeping bag liner, thick base layer, gloves, hat, socks and slide under the quilt. At night most things are frozen including the sinks and taps and bits of the toilets.&lt;/p&gt;
+&lt;h3 id=&#34;day-six-acclimatization-day&#34;&gt;Day Six: Acclimatization day&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;2.54 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 3h 1m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 323.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldaysix&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldaysix&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldaysix/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldaysix/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldaysix&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldaysix/AND_0176.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;There&#39;s a trail leading up out of Dingboche that apparently everyone does as the acclimatization hike. The guide said, it&#39;s 1,200m to the top, which is about a hike from the sea to the top of Mt Seymour and over 5,600m. Needless to say I did the minimum of 400m elevation needed for acclimatization and back into Dingoboche.&lt;/p&gt;
+&lt;p&gt;That was still slow and hard, at one point I measured 1km and 370m took 1h 50m. Just go slow, I was gasping for breath.&lt;/p&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;4.66 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 2h 48m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 149.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldayseven&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldayseven&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldayseven/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldayseven/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldayseven&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayseven/AND_0280.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;h3 id=&#34;day-seven-the-wheels-came-off-a-little&#34;&gt;Day Seven: The wheels came off a little&lt;/h3&gt;
+&lt;p&gt;One of our party got really sick. Possibly the strongest, fittest, most experienced and determined of the group. A combination of a stomach bug which had plagued a couple of people over the last few days hit hard, along with altitude sickness. Once we&#39;d got them to a clinic, we went on a walk to get a bit more acclimitization. &lt;/p&gt;
+&lt;p&gt;After the walk we&#39;d found that things weren&#39;t going well. They got a rush helicopter out to the hospital in Kathmandu. They are doing fine, but it took a week or more to recover, it was nasty and we were all shaken.&lt;/p&gt;
+&lt;h3 id=&#34;day-eight-dingboche-4410m-lobuche-4940m&#34;&gt;Day Eight: Dingboche 4,410m 👉 Lobuche 4,940m&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;6.20 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 4h 35m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 409.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldayeight&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldayeight&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldayeight/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldayeight/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldayeight&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayeight/AND_0493.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&#34;carousel-item &#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayeight/AND_0470.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto me-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldayeight&#34; data-bs-slide=&#34;prev&#34;&gt;Previous&lt;/button&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldayeight&#34; data-bs-slide=&#34;next&#34;&gt;Next&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Note: 👆 Missing last approx. 2km and 100m elevation to Lobuche, because I forgot to charge my watch&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The wheels continued to come off. Another member of our party, another strong, fit and determined person had a dreadful night and fell sick. With similar combinations of stomach bug and altitude sickness. They took a helicopter down to Kathmandu and did heal up, again taking a week or more to recover. Morale in the group wasn&#39;t high at this point as we had gone from 6 people down to 4 in the group.&lt;/p&gt;
+&lt;p&gt;At this point I&#39;d like to highlight two things:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Get insurance for your trip and make sure it covers getting sick and getting airlifted out to a hospital. Most standard travel insurances do not do this.&lt;/li&gt;
+&lt;li&gt;Having an outfitter who organized the whole trip and is in Kathmandu was amazingly helpful. &lt;a href=&#34;https://nepaltrekkingexperts.com/&#34;&gt;They were there&lt;/a&gt; to meet the helicopters with ambulances, get people to the hospital and sort out hotels afterwards. &lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;You might not need this help, but when you do, you&#39;ll be thankful you did.&lt;/p&gt;
+&lt;h3 id=&#34;the-story-continues&#34;&gt;The story continues...&lt;/h3&gt;
+&lt;p&gt;Did we make it to Everest Base Camp? Coming soon - part two of this long blog post 😁&lt;/p&gt;
+        </content>
+    </entry>
     
     <entry>
         <title>West Coast Trail</title>
@@ -154,7 +589,7 @@
 &lt;/p&gt;
 &lt;p&gt;Because of the lack of campgrounds between Tsusiat and Cribbs, this is always a long day. Although it&#39;s long, with the ferry and the long boardwalks, it is a relatively easy walking day. It does have some of my favourite views before arriving at the ferry with the high cliffs looking down onto pristine beaches.&lt;/p&gt;
 &lt;p&gt;At this point we&#39;d be hiking and hanging out with some new friends (👋 to B and B if you are reading). They were great to chat to and kept my daughter distracted. We had some high tides getting to Cribbs, so we had to do a little inland and little on the beach, skirting the high tides a bit.&lt;/p&gt;
-&lt;p&gt;People were wanting to keep going, but my daughter and I decided that the cable car at Carmanah was just too much for us and after 24km crashed at Carmanah. There was only one other person there so we had a nice quite camp.&lt;/p&gt;
+&lt;p&gt;People were wanting to keep going, but my daughter and I decided that the cable car at Carmanah was just too much for us and after 24km crashed at Carmanah. There was only one other person there so we had a quiet camp.&lt;/p&gt;
 &lt;p&gt;At this point every day had been overcast and cloudy, but no rain. Perfect for the West Coast Trail.&lt;/p&gt;
 &lt;h3 id=&#34;day-four-carmanah-to-campers-bay&#34;&gt;Day Four: Carmanah to Campers Bay&lt;/h3&gt;
 &lt;p&gt;
