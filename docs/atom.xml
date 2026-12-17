@@ -1,12 +1,382 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <title>Andy McKay</title>
-    <updated>2026-12-15T01:29:33.612143+00:00</updated>
+    <updated>2026-12-17T22:08:32.536685+00:00</updated>
     <id>https://mckay.pub/</id>
     <author>
         <name>Andy McKay</name>
         <email>andy@mckay.pub</email>
     </author>
+    
+    <entry>
+        <title>Everest Base Camp (part two)</title>
+        <link href="https://mckay.pub/2026-12-13-everest-base-camp.html"/>
+        <published>2026-12-13T00:00:00+00:00</published>
+        <id>https://mckay.pub/2026-12-13-everest-base-camp.html</id>
+        <content type="html">
+            &lt;p&gt;This continues the trip report of hiking to &lt;a href=&#34;/2026-12-12-everest-base-camp.html&#34;&gt;Everest Base Camp&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id=&#34;day-eight-dingboche-4410m-lobuche-4940m&#34;&gt;Day Eight: Dingboche 4,410m 👉 Lobuche 4,940m&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;6.20 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 4h 35m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 409.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldayeight&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldayeight&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldayeight/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldayeight/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldayeight&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayeight/AND_0493.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&#34;carousel-item &#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayeight/AND_0470.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto me-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldayeight&#34; data-bs-slide=&#34;prev&#34;&gt;Previous&lt;/button&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldayeight&#34; data-bs-slide=&#34;next&#34;&gt;Next&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;We made it up to Lobuche on day 8. Climbing up to Lobuche showed another distinct set of changes, the bushes and scrubs gave way to snow, ice, rock and the remains of retreating glaciers. Lobuche itself had snow on the ground and spectacular views of the surrounding mountains.&lt;/p&gt;
+&lt;p&gt;The tea house was crowded and the corridors and rooms were so very cold compared to what we had been in. Oddly the doors and windows in the corridors were open, letting in the oh so cold air.&lt;/p&gt;
+&lt;p&gt;This night we made plans for the next day which was heading up to Everest Base Camp. At this point it turned out I was the only willling to do the remaining two passes on the trip. So we made a plan to split the group and I&#39;d get a porter to help me complete the trek the next day.&lt;/p&gt;
+&lt;p&gt;I was energized by the altitude, the great weather and the amazing views which had changed so much in one day.&lt;/p&gt;
+&lt;h3 id=&#34;day-nine-lobuche-4940m-everest-base-camp-5364m-gorak-shep-5164m&#34;&gt;Day Nine: Lobuche 4,940m 👉 Everest Base Camp 5,364m 👉 Gorak Shep 5,164m&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;11.46 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 9h 41m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 539.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldaynine&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldaynine&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldaynine/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldaynine/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldaynine&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldaynine/signal-2026-11-26-185258.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&#34;carousel-item &#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldaynine/20261123_102028.jpg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&#34;carousel-item &#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldaynine/AND_0281.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&#34;carousel-item &#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldaynine/AND_0615.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto me-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldaynine&#34; data-bs-slide=&#34;prev&#34;&gt;Previous&lt;/button&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldaynine&#34; data-bs-slide=&#34;next&#34;&gt;Next&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;This was a longer day and involved hiking up to Gorak Shep where we&#39;d have lunch. Then onto Everest Base Camp and back to Gorak Shep for the evening. This featured our first use of crampons as the path narrowd and curved around a mountain side with snow and ice for quite a way.&lt;/p&gt;
+&lt;p&gt;The hike up to Everest Base Camp alongside the Khumbu Glacier was amazing. Huge mountains on either side, hiking up along side the glacier. It was windy, but still sunny and enjoyable. Of course, at this elevation going slow was a requirement, but the actual elevation change wasn&#39;t too bad.&lt;/p&gt;
+&lt;p&gt;Naturally around the Everest Base Camp rock, there were lots of people taking their pictures, endlessly going between different poses. People, you know they are these days. This was just a stunning day.&lt;/p&gt;
+&lt;p&gt;It was sunset by the time we got to Gorak Shep and we skipped climbing Kala Patthar, maybe thinking we could try in the morning.&lt;/p&gt;
+&lt;h3 id=&#34;day-ten-gorak-shep-5164m-pheriche-4371m&#34;&gt;Day Ten: Gorak Shep 5,164m 👉 Pheriche 4,371m&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;10.87 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 4h 52m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 183.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldayten&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldayten&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldayten/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldayten/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldayten&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayten/AND_0682.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;Temperatures plummeted to around -25c overnight. Everything in my room froze (but not me). Winds gusted up to 80km/h as they howled down off of Everest and down the valley. I&#39;d spoken to a few other people who were planning on doing the two passes and they had decided not to. Looking at weather, the fact that it was just me and one porter, the weather forecast, and the fact I&#39;d be climbing up another 600m... I decided to head down the mountain with the rest of my group.&lt;/p&gt;
+&lt;p&gt;The next hour I was wearing many layers and doing my best not to get blown off the mountain. The path that narrowed yesterday and we used crampons on became just a white sheet of powder. The powder was being propelled into you at 80km/h. I was following horses and had to turn to shelter from the wind... looking up a minute later the path had vanished.&lt;/p&gt;
+&lt;p&gt;Once we got around the mountain and started our descent down, the wind eased, the sun came out and within an hour we were back to normal.&lt;/p&gt;
+&lt;p&gt;I&#39;m not too worried about missing the passes, a different view of the same mountains would have been nice, but my risk and rewards calculations focused on living another day. According to other people, one person died the day before this and one died the day after. I&#39;m not sure where they were hiking, but it reinforces how dangerous this mountains are and I have no experience at this elevation or weather.&lt;/p&gt;
+&lt;h3 id=&#34;day-eleven-pheriche-4371m-phortse-3800m&#34;&gt;Day Eleven: Pheriche 4,371m 👉 Phortse 3,800m&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;12.43 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 7h 20m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 347.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldayeleven&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldayeleven&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldayeleven/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldayeleven/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldayeleven&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayeleven/AND_0703.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+                &lt;div class=&#34;carousel-item &#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayeleven/AND_0950.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto me-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldayeleven&#34; data-bs-slide=&#34;prev&#34;&gt;Previous&lt;/button&gt;
+        &lt;button type=&#34;button&#34; class=&#34;col-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldayeleven&#34; data-bs-slide=&#34;next&#34;&gt;Next&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;In two days we ended up dropping 1,400m. It&#39;s so much easier to go down than it is up. Original itineraies had us doing almost 20km a day going day, twice the speed heading up. To avoid retreading the same trail, this time we went on the other side of the valley from Tengboche.&lt;/p&gt;
+&lt;p&gt;The trail is much narrower, clings to the side of the mountain and has much more elevation change. It&#39;s also much quieter and off the regular path. Our tea house that night had just 3 other people in it. It was warm again and the wind had dropped. One of my favourite and most relaxing days heading down.&lt;/p&gt;
+&lt;p&gt;We were rewarded with amazing views of the trails below us, Tengboche monastery, and some magnificent &lt;a href=&#34;https://en.wikipedia.org/wiki/Himalayan_tahr&#34;&gt;Himalayan Tahr&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id=&#34;day-twelve-phortse-3800m-namche-bazaar-3440m&#34;&gt;Day Twelve: Phortse 3,800m 👉 Namche Bazaar 3,440m&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;10.01 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 5h 20m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 536.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldaytwelve&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldaytwelve&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldaytwelve/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldaytwelve/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldaytwelve&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;At this point another one of our group left by helicopter, reducing us down to 3 out of the original 6. Although it appear to be only a 360m elevation drop, we had to descend into a canyon, cross a river and then go up the other side. It was tiring, but at this elevation and in this weather, not as bad as it could be.&lt;/p&gt;
+&lt;p&gt;Again, getting off the busy trails was a chance to hike quieter and more beautiful trails. There were trees and birds again.&lt;/p&gt;
+&lt;h3 id=&#34;day-thirteen-namche-bazaar-3440m-phakding-2610m&#34;&gt;Day Thirteen: Namche Bazaar 3,440m 👉 Phakding 2,610m&lt;/h3&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;9.71 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 5h 36m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 307.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldaythirteen&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldaythirteen&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldaythirteen/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldaythirteen/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldaythirteen&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;We decide to break up the hike back to Lukla with another stop. I&#39;m glad we did because at this point I started to come down with a dreadful cold. After lunch, I just fell asleep at the tea house and my friends were nice enough to just let me have a doze for a while.&lt;/p&gt;
+&lt;p&gt;Short distance today and tomorrow, but since I wasn&#39;t feeling great, I could get some rest. Also wild monkeys on the slopes. &lt;/p&gt;
+&lt;p&gt;On the way up the tea house in Phakding was full. There was only one other person staying there. The park shuts down on December 15th so at this point very few people were heading up.&lt;/p&gt;
+&lt;h3 id=&#34;day-fourteen-phakding-2610m-lukla-2860m&#34;&gt;Day Fourteen: Phakding 2,610m 👉 Lukla 2,860m&lt;/h3&gt;
+&lt;p&gt;Another short day back into Lukla and after a day of easy hiking and rest I was feeling better. I was glad we&#39;d taken it slow on the last two days because of that cold though.&lt;/p&gt;
+&lt;p&gt;At this point it felt really nice to be back down in Lukla and see the same scenery we&#39;d seen two week ago. It felt satisfying to have walked all the way up and back, to have made the epic journey and have something to remember, whilst making new friends on the way.&lt;/p&gt;
+&lt;p&gt;
+&lt;div&gt;
+&lt;div class=&#34;gpx&#34;&gt;
+    &lt;div class=&#34;row align-items-start&#34;&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Distance&lt;/h5&gt;
+            &lt;p&gt;7.70 km&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            &lt;h5&gt;Time&lt;/h5&gt;
+            &lt;p&gt;Elapsed: 2h 27m&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&#34;col&#34;&gt;
+            
+                &lt;h5&gt;Elevation&lt;/h5&gt;
+                &lt;p&gt;&lt;span title=&#34;Elevation gain&#34;&gt;📈 466.0 m&lt;/span&gt;
+                &lt;br&gt;
+                ℹ️ &lt;a href=&#34;#elevation-profile-nepaldayfourteen&#34; data-bs-toggle=&#34;collapse&#34;&gt;Click for profile&lt;/a&gt;&lt;/p&gt;
+            
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row collapse&#34; id=&#34;elevation-profile-nepaldayfourteen&#34;&gt;
+        &lt;img src=&#34;/files/gpx/nepaldayfourteen/elevation.png&#34; class=&#34;img-fluid&#34; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;iframe src=&#34;/files/gpx/nepaldayfourteen/route.html&#34; width=&#34;100%&#34; frameborder=&#34;0&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+    &lt;div class=&#34;row&#34;&gt;
+        &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldayfourteen&#34;&gt;
+            &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldayfourteen/AND_8849.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+&lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;h3 id=&#34;day-fifteen-back-to-kathmandu&#34;&gt;Day Fifteen: Back to Kathmandu&lt;/h3&gt;
+&lt;p&gt;The last day we didn&#39;t walk far, just to Lukla airport. As previously mentioned, the weather can cause flights to get cancelled in the afternoon so most guides recommend spending the night before in Lukla so you can get an early flight. The airport was wonderfully chaotic at 7:30am, but our guide got us through it ok.&lt;/p&gt;
+&lt;p&gt;We came in by helicopter, so flying out was... different. The runway being so short and at 11% slope meant the small plane we were on accelerated and shook rather like a roller coaster as it shot down the runway. It&#39;s quite an experience.&lt;/p&gt;
+&lt;h3 id=&#34;summary&#34;&gt;Summary&lt;/h3&gt;
+&lt;p&gt;An amazing hike in an amazing place. Absolutely unforgettable and maybe a once in a lifetime experience. Would I go back? Yes, but not necessarily to Everest Base Camp. Definitely to other parts of Nepal or other hikes near by.&lt;/p&gt;
+        </content>
+    </entry>
     
     <entry>
         <title>Everest Base Camp (part one)</title>
