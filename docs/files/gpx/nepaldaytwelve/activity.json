@@ -2,7 +2,9 @@
     "elapsed_time_seconds": 19230,
     "moving_time_seconds": null,
     "distance_meters": 10008.03,
-    "photos": [],
+    "photos": [
+        "AND_0950.jpeg"
+    ],
     "elevation_gain": 536.0,
     "activity_id": "nepaldaytwelve",
     "max_height": 3989.0,

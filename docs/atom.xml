@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <title>Andy McKay</title>
-    <updated>2026-12-17T22:08:32.536685+00:00</updated>
+    <updated>2026-12-17T22:13:05.337036+00:00</updated>
     <id>https://mckay.pub/</id>
     <author>
         <name>Andy McKay</name>
@@ -218,18 +218,12 @@
                     &lt;img src=&#34;/files/gpx/nepaldayeleven/AND_0703.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
                 &lt;/div&gt;
 
-                &lt;div class=&#34;carousel-item &#34;&gt;
-                    &lt;img src=&#34;/files/gpx/nepaldayeleven/AND_0950.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
-                &lt;/div&gt;
-
             &lt;/div&gt;
         &lt;/div&gt;
     &lt;/div&gt;
 
 &lt;/div&gt;
 &lt;div class=&#34;carousel-controls d-flex justify-content-center my-2&#34;&gt;
-        &lt;button type=&#34;button&#34; class=&#34;col-auto me-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldayeleven&#34; data-bs-slide=&#34;prev&#34;&gt;Previous&lt;/button&gt;
-        &lt;button type=&#34;button&#34; class=&#34;col-auto btn btn-outline-secondary&#34; data-bs-target=&#34;#carousel-id-nepaldayeleven&#34; data-bs-slide=&#34;next&#34;&gt;Next&lt;/button&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/p&gt;
@@ -267,6 +261,10 @@
     &lt;div class=&#34;row&#34;&gt;
         &lt;div class=&#34;carousel slide col-md-12&#34; id=&#34;carousel-id-nepaldaytwelve&#34;&gt;
             &lt;div class=&#34;carousel-inner&#34;&gt;
+
+                &lt;div class=&#34;carousel-item active&#34;&gt;
+                    &lt;img src=&#34;/files/gpx/nepaldaytwelve/AND_0950.jpeg&#34; class=&#34;img-fluid photo&#34;&gt;
+                &lt;/div&gt;
 
             &lt;/div&gt;
         &lt;/div&gt;
