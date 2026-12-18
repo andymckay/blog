@@ -21,6 +21,7 @@ In this list I'm going to go through a whole pile of brands and where the compan
 
 
 
+
 ### <a id="companies">List of companies</a>
 
 |US or not?|Company|Located|Site|
@@ -542,7 +543,7 @@ In this list I'm going to go through a whole pile of brands and where the compan
 |✅|Sea To Summit|🇦🇺 Australia|<a target="_blank" href="https://seatosummit.com/" title="Website">➡️</a>|
 |❌|SealLine|🇺🇸 United States|<a target="_blank" href="https://www.sealline.com/" title="Website">➡️</a>|
 |❌|Seals Sprayskirts|🇺🇸 United States|<a target="_blank" href="https://www.sealsinc.com/" title="Website">➡️</a>|
-|❌|Seaward Kayaks|🇺🇸 United States|<a target="_blank" href="https://www.seawardkayaks.com/" title="Website">➡️</a>|
+|✅|Seaward Kayaks|🇨🇦 Canada|<a target="_blank" href="https://www.seawardkayaks.com/" title="Website">➡️</a>|
 |❌|Seirus|🇺🇸 United States|<a target="_blank" href="https://www.seirus.com/" title="Website">➡️</a>|
 |✅|Selle Royal|🇮🇹 Italy|<a target="_blank" href="https://www.selleroyal.com/" title="Website">➡️</a>|
 |✅|Shimano|🇯🇵 Japan|<a target="_blank" href="https://bike.shimano.com/" title="Website">➡️</a>|
@@ -683,7 +684,7 @@ In this list I'm going to go through a whole pile of brands and where the compan
 |🇦🇺 Australia|15|
 |🇦🇹 Austria|9|
 |🇧🇪 Belgium|1|
-|🇨🇦 Canada|109|
+|🇨🇦 Canada|110|
 |🇨🇳 China|7|
 |🇨🇿 Czech Republic|1|
 |🇩🇰 Denmark|3|
@@ -708,4 +709,4 @@ In this list I'm going to go through a whole pile of brands and where the compan
 |🇨🇭 Switzerland|17|
 |🇹🇼 Taiwan|3|
 |🇬🇧 United Kingdom|25|
-|🇺🇸 United States|332|
+|🇺🇸 United States|331|
